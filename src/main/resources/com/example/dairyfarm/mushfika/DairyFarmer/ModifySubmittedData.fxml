@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="431.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.ModifySubmittedDataController">
+   <children>
+      <Label layoutX="209.0" layoutY="48.0" style="-fx-background-color: grey;" text="Modify Milk Submission" textFill="#f5f2f2">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="submittedSupplyDataRecordLabel" layoutX="67.0" layoutY="101.0" prefHeight="137.0" prefWidth="472.0" style="-fx-background-color: #c6f5ea;" text="Label" />
+      <Label layoutX="38.0" layoutY="261.0" text="Milk Quantity :" />
+      <Label layoutX="38.0" layoutY="315.0" text="Milk Type :" />
+      <Label layoutX="322.0" layoutY="261.0" text="Supply Date :" />
+      <TextField fx:id="milkQualityTextField" layoutX="134.0" layoutY="257.0" />
+      <ComboBox fx:id="milkTypeComboBox" layoutX="134.0" layoutY="311.0" prefWidth="150.0" />
+      <DatePicker fx:id="supplyDateDatePicker" layoutX="403.0" layoutY="257.0" prefHeight="25.0" prefWidth="157.0" />
+      <Button layoutX="202.0" layoutY="365.0" mnemonicParsing="false" onAction="#updateButtonOnAction" text="Update Suppled Milk Submission Data" />
+   </children>
+</AnchorPane>
