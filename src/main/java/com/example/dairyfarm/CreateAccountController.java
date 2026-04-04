@@ -139,12 +139,13 @@ public class CreateAccountController
         }
 
         if (flag){
-            File file;
+
             if (type == "Dairy Farmer") {
                 DairyFarmer dairyFarmer = new DairyFarmer(name, phonNo, email, address, gender, password, dob);
                 farmerList.add(dairyFarmer);
 
                 try {
+                    File file;
                     file = new File("Create Account.bin");
                     FileOutputStream fos = new FileOutputStream(file, true);
                     ObjectOutputStream oos = new ObjectOutputStream(fos);

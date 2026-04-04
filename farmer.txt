@@ -1,0 +1,42 @@
+DairyFarmer : 
+Id = 3607136
+Name = Jobair Mia
+Password = 1234
+PhoneNo = 0123456789
+Email = jobair@gmail.com
+Address = Vola
+Gender = Male
+Dob = 2007-04-19
+Doj = 2026-04-04
+FarmerStatus = Active
+BackAccountNumber = 5243315123456
+AssignedRateCategory = Standard
+
+DairyFarmer : 
+Id = 1757526
+Name = Imtia Amir Nisha
+Password = 9874
+PhoneNo = 01234567893
+Email = nisha@gmailcom
+Address = Bashundhara
+Gender = Female
+Dob = 2008-04-15
+Doj = 2026-04-04
+FarmerStatus = Active
+BackAccountNumber = 3295724123456
+AssignedRateCategory = Premium
+
+DairyFarmer : 
+Id = 9517783
+Name = Namira Islam
+Password = 6541
+PhoneNo = 01234567891
+Email = namira@gmail.com
+Address = Gaibandha
+Gender = Female
+Dob = 2004-04-22
+Doj = 2026-04-04
+FarmerStatus = Inactive
+BackAccountNumber = 5693993123456
+AssignedRateCategory = Standard
+

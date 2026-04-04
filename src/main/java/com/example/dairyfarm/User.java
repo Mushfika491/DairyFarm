@@ -7,7 +7,7 @@ public abstract class User implements Serializable {
     private final String  gender;
     private String id, name, phoneNo, email, address, password ;
     private final LocalDate dob;
-    private LocalDate doj;
+    private final LocalDate doj;
 
 
     public User(String name, String phoneNo, String email, String address, String gender, String password, LocalDate dob) {
@@ -62,9 +62,7 @@ public abstract class User implements Serializable {
     public void setId(String id) {
         this.id = id;
     }
-    public void setDoj(LocalDate doj) {
-        this.doj = doj;
-    }
+
 
     public void setName(String name) {
         this.name = name;
