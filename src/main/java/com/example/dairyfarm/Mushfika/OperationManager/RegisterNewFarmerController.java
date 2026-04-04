@@ -1,5 +1,6 @@
 package com.example.dairyfarm.Mushfika.OperationManager;
 
+import com.example.dairyfarm.AppendableObjectOutputStream;
 import com.example.dairyfarm.Mushfika.DairyFarmer.DairyFarmer;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
@@ -175,12 +176,22 @@ public class RegisterNewFarmerController
 
             File file1 = new File("farmer.bin");
             File file2 = new File("farmer.txt");
+            FileOutputStream fos;
+            ObjectOutputStream oos;
             try{
-                FileOutputStream fos = new FileOutputStream(file1, true);
-                ObjectOutputStream oos = new ObjectOutputStream(fos);
+                if (file1.exists()) {
+                    fos = new FileOutputStream(file1, true);
+                    oos = new AppendableObjectOutputStream(fos);
+
+                }
+                else {
+                    fos = new FileOutputStream(file1);
+                    oos = new ObjectOutputStream(fos);
+                }
                 oos.writeObject(dairyFarmer);
                 oos.close();
 
+                //for text file
                 FileWriter fw = new FileWriter(file2,true);
                 fw.write(dairyFarmer.toString() + "\n\n");
                 fw.close();
