@@ -137,7 +137,7 @@ public class RegisterNewFarmerController
             alert.showAndWait();
         }
 
-        if ((dob == null) && (dob.getYear() > 2008)){
+        if ((dob == null) || (dob.getYear() > 2008)){
             flag = false;
             alert = new Alert(Alert.AlertType.ERROR);
             alert.setTitle("Error Alert");

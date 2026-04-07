@@ -1,42 +1,25 @@
 DairyFarmer : 
-Id = 3607136
-Name = Jobair Mia
+Id = 8626614
+Name = Shah Poran
 Password = 1234
-PhoneNo = 0123456789
-Email = jobair@gmail.com
-Address = Vola
-Gender = Male
-Dob = 2007-04-19
-Doj = 2026-04-04
-FarmerStatus = Active
-BackAccountNumber = 5243315123456
-AssignedRateCategory = Standard
-
-DairyFarmer : 
-Id = 1757526
-Name = Imtia Amir Nisha
-Password = 9874
-PhoneNo = 01234567893
-Email = nisha@gmailcom
+PhoneNo = 12345679891
+Email = shah@gmail.com
 Address = Bashundhara
-Gender = Female
-Dob = 2008-04-15
-Doj = 2026-04-04
+Gender = Male
+Dob = 2000-04-15
+Doj = 2026-04-07
 FarmerStatus = Active
-BackAccountNumber = 3295724123456
-AssignedRateCategory = Premium
-
-DairyFarmer : 
-Id = 9517783
+BackAccountNumber = 8303797123456
+AssignedRateCategory = StandardDairyFarmer : 
+Id = 1991874
 Name = Namira Islam
-Password = 6541
-PhoneNo = 01234567891
+Password = 1236
+PhoneNo = 01234567893
 Email = namira@gmail.com
 Address = Gaibandha
 Gender = Female
-Dob = 2004-04-22
-Doj = 2026-04-04
-FarmerStatus = Inactive
-BackAccountNumber = 5693993123456
-AssignedRateCategory = Standard
-
+Dob = 2002-04-07
+Doj = 2026-04-07
+FarmerStatus = Pending
+BackAccountNumber = 3512806123456
+AssignedRateCategory = Gold
