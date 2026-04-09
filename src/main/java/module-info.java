@@ -1,6 +1,7 @@
 module com.example.dairyfarm {
     requires javafx.controls;
     requires javafx.fxml;
+    requires java.desktop;
 
 
     opens com.example.dairyfarm to javafx.fxml;

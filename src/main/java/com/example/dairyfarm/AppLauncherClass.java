@@ -10,7 +10,7 @@ import java.io.IOException;
 public class AppLauncherClass extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(AppLauncherClass.class.getResource("mushfika/OperationManager/DeleteDairyFarmerAccount.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(AppLauncherClass.class.getResource("mushfika/OperationManager/UpdateDairyFarmerInfo.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("DairyFarm");
         stage.setScene(scene);

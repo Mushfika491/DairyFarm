@@ -177,7 +177,9 @@ public class RegisterNewFarmerController
             File file1 = new File("farmer.bin");
             File file2 = new File("farmer.txt");
             FileOutputStream fos;
-            ObjectOutputStream oos;
+            ObjectOutputStream oos = null;
+
+            FileWriter fw = null;
             try{
                 if (file1.exists()) {
                     fos = new FileOutputStream(file1, true);
@@ -189,15 +191,25 @@ public class RegisterNewFarmerController
                     oos = new ObjectOutputStream(fos);
                 }
                 oos.writeObject(dairyFarmer);
-                oos.close();
+
 
                 //for text file
-                FileWriter fw = new FileWriter(file2,true);
+                fw = new FileWriter(file2,true);
                 fw.write(dairyFarmer.toString() + "\n\n");
-                fw.close();
+
             }
             catch (Exception e){
                 e.printStackTrace();
+            }
+
+            finally {
+                try{
+                    oos.close();
+                    fw.close();
+                }
+                catch(Exception e){
+                    e.printStackTrace();
+                }
             }
 
             successMessageLabel.setText("Farmer registered successfully.");
