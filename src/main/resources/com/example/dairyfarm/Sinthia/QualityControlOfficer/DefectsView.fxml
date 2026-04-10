@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="500.0" prefWidth="600.0" spacing="10.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="com.example.dairyfarm.Sinthia.QualityControlOfficer.controller.DefectsController">
+    <TableView fx:id="defectTable" prefHeight="250.0">
+        <columns>
+            <TableColumn fx:id="idCol" text="Defect ID" />
+            <TableColumn fx:id="typeCol" text="Type" />
+            <TableColumn fx:id="severityCol" text="Severity" />
+        </columns>
+    </TableView>
+    <TextField fx:id="idField" promptText="Defect ID" />
+    <TextField fx:id="typeField" promptText="Type (e.g., Packaging)" />
+    <ComboBox fx:id="severityCombo" promptText="Severity" />
+    <TextArea fx:id="descArea" prefHeight="80" promptText="Description" />
+    <Button onAction="#handleSave" text="Log Defect" />
+   <padding>
+      <Insets bottom="50.0" left="50.0" right="50.0" top="50.0" />
+   </padding>
+</VBox>

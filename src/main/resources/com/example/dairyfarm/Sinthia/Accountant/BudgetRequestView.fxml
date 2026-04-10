@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="450.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.Accountant.controller.BudgetRequestController">
+    <children>
+        <VBox layoutX="50.0" layoutY="30.0" spacing="15.0">
+            <children>
+                <Label text="Submit New Budget Request" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="budgetIdField" promptText="Budget ID (e.g., B-001)" />
+                <TextField fx:id="budgetTypeField" promptText="Budget Type (e.g., Maintenance)" />
+                <TextField fx:id="amountField" promptText="Amount" />
+                <DatePicker fx:id="requestDatePicker" promptText="Request Date" prefWidth="200.0" />
+                <TextArea fx:id="purposeArea" prefHeight="120.0" prefWidth="300.0" promptText="Detailed Purpose" />
+                <Button mnemonicParsing="false" onAction="#submitBudgetBtn" text="Submit Budget" prefWidth="150.0"/>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

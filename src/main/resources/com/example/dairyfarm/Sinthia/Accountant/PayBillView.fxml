@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.Accountant.controller.PayBillController">
+    <children>
+        <VBox layoutX="50.0" layoutY="40.0" spacing="15.0">
+            <children>
+                <Label text="Pay Supplier Bill" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="billIdField" promptText="Bill ID" />
+                <TextField fx:id="supplierField" promptText="Supplier Name" />
+                <TextField fx:id="billAmountField" promptText="Bill Amount" />
+                <DatePicker fx:id="dueDatePicker" promptText="Due Date" prefWidth="200.0" />
+                <Button mnemonicParsing="false" onAction="#createBillBtn" text="Create and Pay Bill" />
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

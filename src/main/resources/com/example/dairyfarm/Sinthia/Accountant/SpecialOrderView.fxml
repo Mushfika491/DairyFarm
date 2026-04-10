@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.Accountant.controller.SpecialOrderController">
+    <children>
+        <VBox layoutX="40.0" layoutY="30.0" spacing="15.0">
+            <children>
+                <Label text="Place Special Order" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="orderIdField" promptText="Order ID" />
+                <TextField fx:id="orderDetailsField" promptText="Order Description" />
+                <ComboBox fx:id="resourceStatusBox" prefWidth="200.0" promptText="Initial Resource Status" />
+                <ComboBox fx:id="orderPriorityBox" prefWidth="200.0" promptText="Order Priority" />
+                <Button fx:id="placeOrderBtn" mnemonicParsing="false" onAction="#handlePlaceOrder" text="Place Order" />
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
