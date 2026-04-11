@@ -1,72 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
-<?import javafx.scene.control.ComboBox?>
-<?import javafx.scene.control.DatePicker?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.control.RadioButton?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
-<?import javafx.scene.control.TextArea?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="841.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.DownloadMilkSupplySummaryController">
+<AnchorPane prefHeight="440.0" prefWidth="660.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.DownloadMilkSupplySummaryController">
    <children>
-      <Label layoutX="161.0" layoutY="44.0" style="-fx-background-color: grey;" text="Download Milk Supply Summary" textFill="#fffbfb">
+      <Label layoutX="146.0" layoutY="29.0" style="-fx-background-color: grey;" text="Download Milk Supply Summary" textFill="#eeeaea">
          <font>
-            <Font name="System Bold" size="18.0" />
+            <Font name="System Bold" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="64.0" layoutY="105.0" text="Summary Period Type :" />
-      <Label layoutX="69.0" layoutY="299.0" text="Start Date :" />
-      <Label layoutX="69.0" layoutY="335.0" text="End Date :" />
-      <DatePicker layoutX="146.0" layoutY="295.0" />
-      <DatePicker layoutX="145.0" layoutY="331.0" />
-      <Button layoutX="217.0" layoutY="382.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="214.0" text="Load Table" />
-      <TableView layoutX="58.0" layoutY="456.0" prefHeight="155.0" prefWidth="499.0">
-        <columns>
-          <TableColumn prefWidth="116.0" text="Submission ID" />
-          <TableColumn prefWidth="87.0" text="Supply Date" />
-            <TableColumn prefWidth="87.0" text="Milk Type" />
-            <TableColumn prefWidth="106.0" text="Quantity " />
-            <TableColumn prefWidth="106.0" text="Status" />
-        </columns>
+      <TableView fx:id="submissionRecordTableView" layoutX="37.0" layoutY="94.0" prefHeight="260.0" prefWidth="588.0">
+         <columns>
+            <TableColumn fx:id="submissionIdTableColumn" prefWidth="95.0" text="Submission ID" />
+            <TableColumn fx:id="milkIdTableColumn" prefWidth="84.0" text="Milk ID" />
+            <TableColumn fx:id="milkTypeTableColumn" prefWidth="87.0" text="Milk Type" />
+            <TableColumn fx:id="quantityTableColumn" prefWidth="86.0" text="Qantity" />
+            <TableColumn fx:id="unitTableColumn" prefWidth="64.0" text="Unit" />
+            <TableColumn fx:id="supplyDateTableColumn" prefWidth="99.0" text="Supply Date" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="72.0" text="Status" />
+         </columns>
       </TableView>
-      <Button layoutX="217.0" layoutY="656.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="214.0" text="Download" />
-      <RadioButton layoutX="206.0" layoutY="105.0" mnemonicParsing="false" text="Daily" />
-      <RadioButton layoutX="287.0" layoutY="105.0" mnemonicParsing="false" text="Monthly" />
-      <RadioButton layoutX="381.0" layoutY="105.0" mnemonicParsing="false" text="Custom Range" />
-      <Label layoutX="68.0" layoutY="140.0" text="For Daily:">
-         <font>
-            <Font name="Century Gothic Bold" size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="69.0" layoutY="170.0" text="Summary Date :" />
-      <DatePicker layoutX="164.0" layoutY="166.0" />
-      <Label layoutX="70.0" layoutY="200.0" text="For Monthly:">
-         <font>
-            <Font name="Century Gothic Bold" size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="69.0" layoutY="229.0" text="Month :" />
-      <Label layoutX="326.0" layoutY="229.0" text="Year :" />
-      <ComboBox layoutX="131.0" layoutY="225.0" prefWidth="150.0" />
-      <ComboBox layoutX="371.0" layoutY="225.0" prefWidth="150.0" />
-      <Label layoutX="70.0" layoutY="271.0" text="Custom Range :">
-         <font>
-            <Font name="Century Gothic Bold" size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="59.0" layoutY="422.0" text="Summary Table :">
-         <font>
-            <Font name="Century Gothic Bold" size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="371.0" layoutY="618.0" prefHeight="17.0" prefWidth="187.0" text="Display error messages" textFill="#d71a1a" />
-      <Label layoutX="60.0" layoutY="618.0" prefHeight="17.0" prefWidth="187.0" text="Display success messages" textFill="#0b9a4b" />
-      <Button layoutX="478.0" layoutY="422.0" mnemonicParsing="false" text="Reset Table" />
-      <TextArea layoutX="81.0" layoutY="727.0" prefHeight="92.0" prefWidth="380.0" text="reportTitle&#10;farmerId&#10;farmerName&#10;selectedPeriodType&#10;selectedPeriodValue&#10;totalNumberOfSubmissions" />
+      <Button layoutX="45.0" layoutY="393.0" mnemonicParsing="false" onAction="#loadTableButtonOnAction" prefHeight="25.0" prefWidth="171.0" text="Load Table" />
+      <Label fx:id="successMessageLabel" layoutX="45.0" layoutY="362.0" prefHeight="17.0" prefWidth="308.0" textFill="#0a750c" />
+      <Label fx:id="errorMessageLabel" layoutX="361.0" layoutY="362.0" prefHeight="17.0" prefWidth="290.0" textFill="#940d0d" />
+      <Button layoutX="462.0" layoutY="393.0" mnemonicParsing="false" onAction="#downloadButtonOnAction" prefHeight="25.0" prefWidth="171.0" text="Download Summary" />
    </children>
 </AnchorPane>

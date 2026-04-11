@@ -12,6 +12,7 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
+import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
 import javax.imageio.IIOException;
@@ -39,6 +40,12 @@ public class UpdateDairyFarmerInfoController
     ObservableList<DairyFarmer> farmerList = FXCollections.observableArrayList();
     @javafx.fxml.FXML
     private Button updateButton;
+    @javafx.fxml.FXML
+    private AnchorPane mainPane1;
+    @javafx.fxml.FXML
+    private Label errorMessageLabel;
+    @javafx.fxml.FXML
+    private Label successMessageLabel;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -56,20 +63,22 @@ public class UpdateDairyFarmerInfoController
     public void updateButtonOnAction(ActionEvent actionEvent) throws IOException {
         DairyFarmer selectedFarmer = farmerListTableView.getSelectionModel().getSelectedItem();
 
+        if (selectedFarmer == null) {
+            errorMessageLabel.setText("Please select a farmer first");
+            return;
+        }
+
         FXMLLoader fxmlLoader = new FXMLLoader(AppLauncherClass.class.getResource("mushfika/OperationManager/UpdateDairyFarmerInfoSecond.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
-        Stage stage = (Stage) updateButton.getScene().getWindow();
-        stage.setTitle("DairyFarm");
-        stage.setScene(scene);
-        stage.show();
 
         UpdateDairyFarmerInfoSecondController nextController = fxmlLoader.getController();
         nextController.dairyFarmerToUpdate = selectedFarmer;
         nextController.setFarmerInfo();
 
-
-
-
+        Stage stage = (Stage) updateButton.getScene().getWindow();
+        stage.setTitle("DairyFarm");
+        stage.setScene(scene);
+        stage.show();
 
     }
 

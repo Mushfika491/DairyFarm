@@ -7,8 +7,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="500.0" prefWidth="718.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.OperationManager.UpdateDairyFarmerInfoController">
+<AnchorPane fx:id="mainPane1" prefHeight="500.0" prefWidth="718.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.OperationManager.UpdateDairyFarmerInfoController">
    <children>
       <Label layoutX="216.0" layoutY="33.0" style="-fx-background-color: grey;" text="Update Dairy Farmer Info" textFill="#fff8f8">
          <font>
@@ -28,5 +27,7 @@
       </TableView>
       <Button fx:id="updateButton" layoutX="455.0" layoutY="389.0" mnemonicParsing="false" onAction="#updateButtonOnAction" prefHeight="35.0" prefWidth="212.0" text="Update Seclected Farmer Informaton" />
       <Button layoutX="52.0" layoutY="389.0" mnemonicParsing="false" onAction="#loadTableButtonOnAction" prefHeight="35.0" prefWidth="212.0" text="Load Table" />
+      <Label fx:id="successMessageLabel" layoutX="32.0" layoutY="456.0" prefHeight="17.0" prefWidth="263.0" textFill="#16a11f" />
+      <Label fx:id="errorMessageLabel" layoutX="409.0" layoutY="456.0" prefHeight="17.0" prefWidth="263.0" textFill="#e81414" />
    </children>
 </AnchorPane>

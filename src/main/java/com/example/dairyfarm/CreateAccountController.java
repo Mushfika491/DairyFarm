@@ -183,6 +183,9 @@ public class CreateAccountController
                 passPasswordField.clear();
                 userTypeComboBox.setValue(null);
 
+            } else if (type.equals("Operation Manager")) {
+
+
             }
         }
 

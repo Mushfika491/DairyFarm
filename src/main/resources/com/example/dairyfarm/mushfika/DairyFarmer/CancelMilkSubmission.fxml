@@ -7,11 +7,11 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.CancelMilkSubmissionController">
+<AnchorPane prefHeight="431.0" prefWidth="613.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.CancelMilkSubmissionController">
    <children>
-      <Label layoutX="200.0" layoutY="44.0" style="-fx-background-color: grey;" text="Cancel Milk Submission" textFill="#eee4e4">
+      <Label layoutX="187.0" layoutY="44.0" style="-fx-background-color: grey;" text="Cancel Milk Submission" textFill="#eee4e4">
          <font>
-            <Font name="System Bold" size="18.0" />
+            <Font name="System Bold" size="24.0" />
          </font>
       </Label>
       <TableView fx:id="submissonRecordTableView" layoutX="41.0" layoutY="107.0" prefHeight="200.0" prefWidth="531.0">
@@ -23,7 +23,9 @@
             <TableColumn fx:id="submissionStatusTableColumn" prefWidth="125.0" text="Submission Status" />
         </columns>
       </TableView>
-      <Button layoutX="243.0" layoutY="354.0" mnemonicParsing="false" onAction="#cancelButtonOnAction" text="Cancel Submission" />
-      <Label fx:id="messageLable" layoutX="41.0" layoutY="323.0" prefHeight="17.0" prefWidth="267.0" text="Label" textFill="#11b221" />
+      <Button layoutX="368.0" layoutY="327.0" mnemonicParsing="false" onAction="#cancelButtonOnAction" prefHeight="25.0" prefWidth="200.0" text="Cancel Submission" />
+      <Label fx:id="successMessageLabel" layoutX="40.0" layoutY="369.0" prefHeight="17.0" prefWidth="300.0" textFill="#0b9416" />
+      <Label fx:id="errorMessageLabel" layoutX="354.0" layoutY="369.0" prefHeight="17.0" prefWidth="254.0" textFill="#90260b" />
+      <Button layoutX="41.0" layoutY="325.0" mnemonicParsing="false" onAction="#loadTableButtonOnAction" prefHeight="25.0" prefWidth="210.0" text="Load Table" />
    </children>
 </AnchorPane>

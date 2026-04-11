@@ -7,6 +7,8 @@ import javafx.collections.ObservableList;
 import java.io.*;
 
 public class GenericFileManager {
+
+
     public static <T> ObservableList<T> readAll(Class<T> clazz, String fileName) {
         ObservableList<T> list = FXCollections.observableArrayList();
 
@@ -60,4 +62,3 @@ public class GenericFileManager {
         }
     }
 }
-

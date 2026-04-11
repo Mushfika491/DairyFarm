@@ -225,5 +225,6 @@ public class RegisterNewFarmerController
             AssignedRateComboxBox.setValue(null);
         }
         else{errorMessageLabel.setText("Farmer registration failed");}
+
     }
 }

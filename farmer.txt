@@ -1,42 +1,28 @@
 DairyFarmer : 
-Id = 7131872
-Name = Shah Poran
+Id = 6546321
+Name = fgjdhja
 Password = 1234
 PhoneNo = 01234567891
-Email = poran@gmail.com
-Address = Natore
+Email = fgjdhja@gmail.com
+Address = zcaac
 Gender = Male
-Dob = 2000-04-14
-Doj = 2026-04-08
+Dob = 2000-04-23
+Doj = 2026-04-10
 FarmerStatus = Active
-BackAccountNumber = 5180860123456
+BackAccountNumber = 6202669123456
 AssignedRateCategory = Standard
 
 DairyFarmer : 
-Id = 3365669
-Name = Namira Islam
-Password = 1236
-PhoneNo = 01234567893
-Email = namira@gmail.com
-Address = Gaibandha
+Id = 1650123
+Name = svcgsd
+Password = 1234
+PhoneNo = 01234567892
+Email = svcgsd@gmail.com
+Address = sca c
 Gender = Female
-Dob = 2000-04-07
-Doj = 2026-04-08
+Dob = 2000-04-09
+Doj = 2026-04-10
 FarmerStatus = Inactive
-BackAccountNumber = 2522830123456
-AssignedRateCategory = Standard
-
-DairyFarmer : 
-Id = 7861956
-Name = Jobayer Rahman
-Password = 1237
-PhoneNo = 01234567894
-Email = jobayer@gmai.com
-Address = Natar
-Gender = Male
-Dob = 2003-04-14
-Doj = 2026-04-08
-FarmerStatus = Pending
-BackAccountNumber = 9709902123456
-AssignedRateCategory = Standard
+BackAccountNumber = 7014476123456
+AssignedRateCategory = Premium
 

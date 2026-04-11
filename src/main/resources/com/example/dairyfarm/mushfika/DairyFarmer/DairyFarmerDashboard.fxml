@@ -1,14 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.DairyFarmerDashboardController"
-            prefHeight="400.0" prefWidth="600.0">
 
-</AnchorPane>
+<BorderPane fx:id="farmerDashboardBP" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.DairyFarmerDashboardController">
+   <left>
+      <VBox prefHeight="375.0" prefWidth="191.0" style="-fx-background-color: rgba(100,100,100,1);" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#supplyMilkSupplyInfoButtonOnAction" prefHeight="38.0" prefWidth="191.0" text="Submit Dairy Milk Supply Info">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#modifyMilkSubmissionDataButtonOnAction" prefHeight="38.0" prefWidth="191.0" text="Modify Milk Submission Data">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#cancelMilkSubmissionButtonOnAction" prefHeight="33.0" prefWidth="191.0" text="Cancel Milk Submission">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#viewMilkSubmissonHistoryButtonOnAction" prefHeight="39.0" prefWidth="191.0" text="View Milk Submission History">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#downloadMilkSupplySummaryButtonOnAction" prefHeight="41.0" prefWidth="191.0" text="Dowload Milk Suppy Summary">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#signOutButtonOnAction" prefHeight="31.0" prefWidth="191.0" text="Sign Out">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="farmerDashboardAP" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER" layoutX="145.0" layoutY="135.0" prefHeight="70.0" prefWidth="322.0" text="WELCOME TO" textFill="#168feb">
+               <font>
+                  <Font size="48.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="48.0" layoutY="198.0" prefHeight="70.0" prefWidth="517.0" text="DAIRY FARMER " textFill="#168feb">
+               <font>
+                  <Font size="48.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="166.0" layoutY="262.0" prefHeight="35.0" prefWidth="280.0" text="DASHBOAD" textFill="#168feb">
+               <font>
+                  <Font size="48.0" />
+               </font>
+            </Label>
+            <Label fx:id="messageLabel" layoutX="14.0" layoutY="14.0" prefHeight="17.0" prefWidth="294.0" />
+         </children>
+      </AnchorPane>
+   </center>
+   <top>
+      <Label prefHeight="23.0" prefWidth="818.0" text=" Dairy Farmer Dashboard" BorderPane.alignment="CENTER" />
+   </top>
+</BorderPane>
