@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="466.0" prefWidth="768.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Nazia.InventoryManager.InventoryManagerStocksController">
+    <children>
+        <Label layoutX="347.0" layoutY="1.0" text="Stocks">
+            <font>
+                <Font name="System Bold" size="18.0" />
+            </font>
+        </Label>
+        <TableView fx:id="stocksTableView" layoutX="8.0" layoutY="44.0" prefHeight="244.0" prefWidth="752.0">
+            <columns>
+                <TableColumn fx:id="productIdTableColumn" prefWidth="106.0" text="Product ID" />
+                <TableColumn fx:id="productNameTableColumn" prefWidth="159.0" text="Product Name" />
+                <TableColumn fx:id="milkTypeTableColumn" prefWidth="114.0" text="Milk Type" />
+                <TableColumn fx:id="quantityTableColumn" prefWidth="107.0" text="Quantity" />
+                <TableColumn fx:id="expiryDateTableColumn" prefWidth="161.0" text="Expiry Date" />
+                <TableColumn fx:id="priceTableColumn" prefWidth="102.0" text="Price" />
+            </columns>
+        </TableView>
+        <Label layoutX="8.0" layoutY="315.0" text="Enter product name:" />
+        <Label layoutX="8.0" layoutY="350.0" text="Enter product ID:" />
+        <Label layoutX="8.0" layoutY="384.0" text="Select Milk Type:" />
+        <ComboBox fx:id="milkTypeComboBox" layoutX="122.0" layoutY="381.0" prefWidth="150.0" />
+        <TextField fx:id="enterProductIdTextField" layoutX="123.0" layoutY="347.0" />
+        <TextField fx:id="enterProductNameTextField" layoutX="123.0" layoutY="312.0" />
+        <TextField fx:id="enterQuantityTextField" layoutX="393.0" layoutY="312.0" />
+        <Label layoutX="286.0" layoutY="316.0" text="Enter quantity:" />
+        <DatePicker fx:id="enterExpiryDateDatePicker" layoutX="393.0" layoutY="347.0" />
+        <Label layoutX="288.0" layoutY="351.0" text="Enter Expiry date:" />
+        <Button layoutX="375.0" layoutY="419.0" mnemonicParsing="false" onAction="#addNewProductButtonOnAction" prefHeight="25.0" prefWidth="118.0" text="Add New Product" />
+        <Button layoutX="671.0" layoutY="350.0" mnemonicParsing="false" onAction="#filterButtonOnAction" prefHeight="25.0" prefWidth="84.0" text="Filter" />
+        <TextField fx:id="searchTextField" layoutX="530.0" layoutY="16.0" prefHeight="25.0" prefWidth="168.0" promptText="Search product name" />
+        <Button layoutX="703.0" layoutY="16.0" mnemonicParsing="false" onAction="#searchButtonOnAction" text="Search" />
+        <DatePicker fx:id="filterExpiryDateDatePicker" layoutX="621.0" layoutY="314.0" prefHeight="25.0" prefWidth="139.0" />
+        <Label layoutX="621.0" layoutY="295.0" text="Filter by Date:" />
+        <Button layoutX="8.0" layoutY="4.0" mnemonicParsing="false" onAction="#homeButtonOnAction" text="Home">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Button>
+        <Button layoutX="505.0" layoutY="419.0" mnemonicParsing="false" onAction="#loadProductButtonOnAction" text="Load Products" />
+        <TextField fx:id="pricePerProductTextField" layoutX="393.0" layoutY="380.0" />
+        <Label layoutX="288.0" layoutY="385.0" text="Batch Price:" />
+    </children>
+</AnchorPane>
