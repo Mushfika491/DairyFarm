@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20.0" prefHeight="300.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.RoleSelectionController">
+    <children>
+        <Label text="Select User Role" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+        <Button text="Accountant Dashboard" prefWidth="200.0" onAction="#openAccountantMenu" />
+        <Button text="Quality Control Officer Dashboard" prefWidth="200.0" onAction="#openQualityMenu" />
+    </children>
+</VBox>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10.0" prefHeight="500.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.QualityControlOfficer.controller.BioSecurityRecordController">
+    <TableView fx:id="bioTable" prefHeight="250.0">
+        <columns>
+            <TableColumn fx:id="idCol" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="dateCol" text="Date" prefWidth="100"/>
+            <TableColumn fx:id="officerCol" text="Officer" prefWidth="120"/>
+            <TableColumn fx:id="protocolCol" text="Protocol" prefWidth="280"/>
+        </columns>
+    </TableView>
+    <GridPane vgap="10" hgap="10">
+        <TextField fx:id="idField" promptText="Record ID" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <DatePicker fx:id="datePicker" promptText="Date" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <TextField fx:id="officerField" promptText="Officer Name" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="protocolField" promptText="Protocol" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <TextArea fx:id="obsArea" promptText="Observations" prefHeight="80" GridPane.rowIndex="2" GridPane.columnSpan="2"/>
+    </GridPane>
+    <Button onAction="#handleSave" text="Save Record" />
+</VBox>

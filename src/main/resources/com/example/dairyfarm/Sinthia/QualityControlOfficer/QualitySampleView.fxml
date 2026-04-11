@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10.0" prefHeight="500.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.QualityControlOfficer.controller.QualitySampleController">
+    <TableView fx:id="sampleTable" prefHeight="250.0">
+        <columns>
+            <TableColumn fx:id="idCol" text="Sample ID" />
+            <TableColumn fx:id="typeCol" text="Type" />
+            <TableColumn fx:id="resultCol" text="Result" />
+            <TableColumn fx:id="statusCol" text="Status" />
+        </columns>
+    </TableView>
+    <HBox spacing="10">
+        <TextField fx:id="idField" promptText="Sample ID" />
+        <TextField fx:id="typeField" promptText="Sample Type" />
+    </HBox>
+    <HBox spacing="10">
+        <DatePicker fx:id="datePicker" promptText="Test Date" />
+        <TextField fx:id="resultField" promptText="Result" />
+    </HBox>
+    <ComboBox fx:id="statusCombo" promptText="Status" prefWidth="200"/>
+    <Button onAction="#handleSave" text="Log Sample" />
+</VBox>

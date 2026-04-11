@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.Accountant.controller.ReportGeneratorController">
+    <children>
+        <Label layoutX="25.0" layoutY="14.0" text="Financial Report Generator" style="-fx-font-size: 18px;"/>
+        <TableView fx:id="transactionTable" layoutX="25.0" layoutY="50.0" prefHeight="200.0" prefWidth="400.0">
+            <columns>
+                <TableColumn fx:id="reportIdCol" prefWidth="100.0" text="ID" />
+                <TableColumn fx:id="reportAmtCol" prefWidth="150.0" text="Amount" />
+                <TableColumn fx:id="reportCatCol" prefWidth="150.0" text="Category" />
+            </columns>
+        </TableView>
+        <TextArea fx:id="reportPreviewArea" editable="false" layoutX="440.0" layoutY="50.0" prefHeight="350.0" prefWidth="240.0" promptText="Report Summary Preview..." />
+        <HBox layoutX="25.0" layoutY="420.0" spacing="20.0">
+            <children>
+                <Button fx:id="previewReportBtn" mnemonicParsing="false" text="Generate Preview" />
+                <Button fx:id="exportPdfBtn" mnemonicParsing="false" text="Export as PDF" />
+                <Button fx:id="exportExcelBtn" mnemonicParsing="false" text="Export as Excel" />
+            </children>
+        </HBox>
+    </children>
+</AnchorPane>
