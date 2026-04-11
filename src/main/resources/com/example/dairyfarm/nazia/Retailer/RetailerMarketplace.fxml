@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="530.0" prefWidth="773.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Nazia.Retailer.RetailerMarketplaceController">
+    <children>
+        <Label layoutX="334.0" layoutY="14.0" text="Marketplace">
+            <font>
+                <Font name="System Bold" size="18.0" />
+            </font>
+        </Label>
+        <TableView fx:id="marketplaceTableView" layoutX="12.0" layoutY="50.0" prefHeight="215.0" prefWidth="749.0">
+            <columns>
+                <TableColumn fx:id="productNameTableColumn" prefWidth="199.0" text="Product Name" />
+                <TableColumn fx:id="milkTypeTableColumn" prefWidth="149.0" text="Milk Type" />
+                <TableColumn fx:id="expiryDateTableColumn" prefWidth="173.0" text="Expiry Date" />
+                <TableColumn fx:id="quantityTableColumn" prefWidth="104.0" text="Quantity" />
+                <TableColumn fx:id="priceTableColumn" prefWidth="123.0" text="Price" />
+            </columns>
+        </TableView>
+        <Label layoutX="23.0" layoutY="337.0" text="Product name:" />
+        <Label layoutX="25.0" layoutY="384.0" text="Milk type" />
+        <TextField fx:id="searchProductNameTextField" layoutX="110.0" layoutY="333.0" />
+        <Button layoutX="13.0" layoutY="425.0" mnemonicParsing="false" onAction="#filterButtonOnAction" prefHeight="25.0" prefWidth="124.0" text="Filter" />
+        <TableView fx:id="cartTableView" layoutX="308.0" layoutY="307.0" prefHeight="158.0" prefWidth="453.0">
+            <columns>
+                <TableColumn fx:id="cartProductNameTableColumn" prefWidth="163.0" text="Product name" />
+                <TableColumn fx:id="cartMilkTypeTableColumn" prefWidth="119.0" text="Milk Type" />
+                <TableColumn fx:id="cartQuantityTableColumn" prefWidth="76.0" text="Quantity" />
+                <TableColumn fx:id="cartPriceTableColumn" prefWidth="94.0" text="Price" />
+                <TableColumn fx:id="cartExpiryDateTableColumn" prefWidth="173.0" text="Expiry Date" />
+            </columns>
+        </TableView>
+        <Label layoutX="501.0" layoutY="286.0" prefHeight="19.0" prefWidth="67.0" text="Cart Items">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <Label layoutX="100.0" layoutY="307.0" prefHeight="17.0" prefWidth="108.0" text="Search Products">
+            <font>
+                <Font name="System Bold" size="12.0" />
+            </font>
+        </Label>
+        <Label fx:id="totalPriceLabel" alignment="CENTER_RIGHT" layoutX="420.0" layoutY="471.0" prefHeight="17.0" prefWidth="339.0" text="Total Price : ">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <Button layoutX="635.0" layoutY="492.0" mnemonicParsing="false" onAction="#confirmOrderButtonOnAction" prefHeight="19.0" prefWidth="124.0" text="Confirm Order" />
+        <Label fx:id="orderSuccessfulLabel" alignment="CENTER_RIGHT" layoutX="610.0" layoutY="19.0" prefHeight="17.0" prefWidth="149.0" />
+        <ComboBox fx:id="filterMilkTypeComboBox" layoutX="110.0" layoutY="380.0" prefWidth="150.0" />
+        <Button layoutX="12.0" layoutY="7.0" mnemonicParsing="false" onAction="#homeButtonOnAction" text="Home" />
+        <Button layoutX="24.0" layoutY="273.0" mnemonicParsing="false" onAction="#loadProductButtonOnAction" prefHeight="25.0" prefWidth="276.0" text="Load Products" />
+        <Button layoutX="176.0" layoutY="425.0" mnemonicParsing="false" onAction="#addToCartButtonOnAction" prefHeight="25.0" prefWidth="124.0" text="Add to Cart" />
+    </children>
+</AnchorPane>
