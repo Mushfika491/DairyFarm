@@ -2,15 +2,16 @@ package com.example.dairyfarm.Nazia.Retailer;
 
 import com.example.dairyfarm.Nazia.InventoryManager.InventoryManager;
 
+import java.io.Serializable;
 import java.time.LocalDate;
 
-public class Retailer extends InventoryManager {
+public class Retailer extends InventoryManager implements Serializable {
 
     private String productName, milkType;
     private int quantity;
 
-    public Retailer(String name, String phoneNo, String email, String address, String gender, String password, LocalDate dob, String productName, String milkType, int productId, int quantity, LocalDate expiryDate, String productName1, String milkType1, int quantity1) {
-        super(name, phoneNo, email, address, gender, password, dob, productName, milkType, productId, quantity, expiryDate);
+    public Retailer(String productName, String milkType, int productId, int quantity, LocalDate expiryDate, float price, String productName1, String milkType1, int quantity1) {
+        super(productName, milkType, productId, quantity, expiryDate, price);
         this.productName = productName1;
         this.milkType = milkType1;
         this.quantity = quantity1;
@@ -26,10 +27,12 @@ public class Retailer extends InventoryManager {
         this.productName = productName;
     }
 
+    @Override
     public String getMilkType() {
         return milkType;
     }
 
+    @Override
     public void setMilkType(String milkType) {
         this.milkType = milkType;
     }
@@ -42,14 +45,5 @@ public class Retailer extends InventoryManager {
     @Override
     public void setQuantity(int quantity) {
         this.quantity = quantity;
-    }
-
-    @Override
-    public String toString() {
-        return "Retailer{" +
-                "productName='" + productName + '\'' +
-                ", milkType='" + milkType + '\'' +
-                ", quantity=" + quantity +
-                '}';
     }
 }
