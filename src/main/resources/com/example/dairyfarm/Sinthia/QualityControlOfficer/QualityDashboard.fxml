@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" spacing="10.0" prefHeight="450.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.QualityControlOfficer.controller.QualityDashboardController">
+    <children>
+        <Label text="Quality Control Panel" style="-fx-font-weight: bold; -fx-padding: 10;" />
+        <Button text="Record Inspection" prefWidth="200.0" onAction="#launchInspection" />
+        <Button text="Quality Sample Log" prefWidth="200.0" onAction="#launchSamples" />
+        <Button text="Quality Sample Log" prefWidth="200.0" onAction="#launchQualityReport" />
+        <Button text="Sanitation Log" prefWidth="200.0" onAction="#launchSanitation" />
+        <Button text="Bio-Security Records" prefWidth="200.0" onAction="#launchBioSecurity" />
+        <Button text="Log Defects" prefWidth="200.0" onAction="#launchDefects" />
+        <Button text="Corrective Actions" prefWidth="200.0" onAction="#launchCorrective" />
+    </children>
+</VBox>

@@ -24,6 +24,14 @@ public class DairyFarmer extends User implements Serializable {
         this.setId(this.generateId());
     }
 
+    public DairyFarmer(String id,String name, String phoneNo, String email, String address, String gender, String password, LocalDate dob, String farmerStatus, String backAccountNumber, String assignedRateCategory) {
+        super(name, phoneNo, email, address, gender, password, dob);
+        this.setId(id);
+        this.farmerStatus = farmerStatus;
+        this.backAccountNumber = backAccountNumber;
+        this.assignedRateCategory = assignedRateCategory;
+    }
+
     public String getFarmerStatus() {
         return farmerStatus;
     }

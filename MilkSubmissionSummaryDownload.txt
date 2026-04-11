@@ -1,0 +1,54 @@
+MilkSubmission :
+SubmissionId = S-23
+MilkId = M-51
+milkType = Cow
+Quantity = 50.0
+Unit = Litre(L)
+SupplyDate = 2026-04-02
+Status = Pending
+
+MilkSubmission :
+SubmissionId = S-42
+MilkId = M-15
+milkType = Buffalo
+Quantity = 40.0
+Unit = Litre(L)
+SupplyDate = 2026-03-29
+Status = Pending
+
+MilkSubmission :
+SubmissionId = S-32
+MilkId = M-93
+milkType = Goat
+Quantity = 30.0
+Unit = Litre(L)
+SupplyDate = 2026-04-01
+Status = Pending
+
+MilkSubmission :
+SubmissionId = S-27
+MilkId = M-83
+milkType = Cow
+Quantity = 20.0
+Unit = Litre(L)
+SupplyDate = 2026-04-09
+Status = Pending
+
+MilkSubmission :
+SubmissionId = S-78
+MilkId = M-77
+milkType = Goat
+Quantity = 15.0
+Unit = Litre(L)
+SupplyDate = 2026-04-02
+Status = Pending
+
+MilkSubmission :
+SubmissionId = S-63
+MilkId = M-34
+milkType = Buffalo
+Quantity = 45.0
+Unit = Litre(L)
+SupplyDate = 2026-04-03
+Status = Pending
+

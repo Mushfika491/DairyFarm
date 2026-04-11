@@ -4,10 +4,10 @@ import java.io.Serializable;
 import java.time.LocalDate;
 
 public abstract class User implements Serializable {
-    private final String  gender;
+    private final String gender;
     private String id, name, phoneNo, email, address, password ;
-    private final LocalDate dob;
-    private LocalDate doj;
+    private  final LocalDate dob,doj;
+
 
 
     public User(String name, String phoneNo, String email, String address, String gender, String password, LocalDate dob) {
@@ -62,9 +62,7 @@ public abstract class User implements Serializable {
     public void setId(String id) {
         this.id = id;
     }
-    public void setDoj(LocalDate doj) {
-        this.doj = doj;
-    }
+
 
     public void setName(String name) {
         this.name = name;
@@ -85,6 +83,18 @@ public abstract class User implements Serializable {
     public void setPassword(String password) {
         this.password = password;
     }
+
+//    public void setGender(String gender) {
+//        this.gender = gender;
+//    }
+
+//    public void setDob(LocalDate dob) {
+//        this.dob = dob;
+//    }
+//
+//    public void setDoj(LocalDate doj) {
+//        this.doj = doj;
+//    }
 
     @Override
     public String toString() {

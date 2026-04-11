@@ -8,11 +8,11 @@
 <?import javafx.scene.control.RadioButton?>
 <?import javafx.scene.control.TextArea?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="466.0" prefWidth="605.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.OperationManager.RegisterNewFarmerController">
+<AnchorPane prefHeight="532.0" prefWidth="639.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.OperationManager.RegisterNewFarmerController">
    <children>
       <Label layoutX="233.0" layoutY="32.0" style="-fx-background-color: grey;" text="Register New Farmer" textFill="#f8f3f3">
          <font>
@@ -31,14 +31,17 @@
       <TextField fx:id="emailTextField" layoutX="142.0" layoutY="121.0" />
       <TextField fx:id="phoneNoTextField" layoutX="142.0" layoutY="156.0" />
       <TextArea fx:id="addressTextArea" layoutX="142.0" layoutY="233.0" prefHeight="17.0" prefWidth="149.0" />
-      <RadioButton fx:id="maleRadioButton" layoutX="384.0" layoutY="86.0" mnemonicParsing="false" text="Male" />
-      <RadioButton fx:id="femaleRadioButton" layoutX="444.0" layoutY="86.0" mnemonicParsing="false" text="Female" />
-      <RadioButton fx:id="othersRadioButton" layoutX="514.0" layoutY="86.0" mnemonicParsing="false" text="Others" />
+      <RadioButton fx:id="maleRadioButton" layoutX="384.0" layoutY="86.0" mnemonicParsing="false" text="Male">
+         <toggleGroup>
+            <ToggleGroup fx:id="tg" />
+         </toggleGroup></RadioButton>
+      <RadioButton fx:id="femaleRadioButton" layoutX="444.0" layoutY="86.0" mnemonicParsing="false" text="Female" toggleGroup="$tg" />
+      <RadioButton fx:id="othersRadioButton" layoutX="514.0" layoutY="86.0" mnemonicParsing="false" text="Others" toggleGroup="$tg" />
       <DatePicker fx:id="dobDatePicker" layoutX="415.0" layoutY="121.0" prefHeight="25.0" prefWidth="150.0" />
       <ComboBox fx:id="statusComboBox" layoutX="416.0" layoutY="156.0" prefWidth="150.0" />
       <ComboBox fx:id="AssignedRateComboxBox" layoutX="322.0" layoutY="232.0" prefHeight="25.0" prefWidth="161.0" />
       <Button layoutX="203.0" layoutY="289.0" mnemonicParsing="false" onAction="#registerButtonOnAction" prefHeight="25.0" prefWidth="244.0" text="Register New Farmer" />
-      <TextArea fx:id="outputTextArea" layoutX="71.0" layoutY="361.0" prefHeight="90.0" prefWidth="503.0" promptText="OUTPUT DISPLAY" />
+      <TextArea fx:id="outputTextArea" layoutX="71.0" layoutY="361.0" prefHeight="137.0" prefWidth="503.0" promptText="OUTPUT DISPLAY" />
       <Label fx:id="successMessageLabel" layoutX="74.0" layoutY="333.0" prefHeight="17.0" prefWidth="221.0" textFill="#16a11f" />
       <Label fx:id="errorMessageLabel" layoutX="348.0" layoutY="333.0" prefHeight="17.0" prefWidth="221.0" textFill="#e81414" />
       <Label layoutX="66.0" layoutY="202.0" text="Password :" />

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" spacing="10.0" prefHeight="400.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.Accountant.controller.AccountantDashboardController">
+    <children>
+        <Label text="Accountant Tasks" style="-fx-font-weight: bold; -fx-padding: 10;" />
+        <Button text="Budget Request" prefWidth="200.0" onAction="#launchBudgetRequest" />
+        <Button text="Pay Supplier Bill" prefWidth="200.0" onAction="#launchPayBill" />
+        <Button text="Record Transaction" prefWidth="200.0" onAction="#launchRecordTransaction" />
+        <Button text="Resource Request" prefWidth="200.0" onAction="#launchResource" />
+        <Button text="Special Order" prefWidth="200.0" onAction="#launchSpecialOrder" />
+        <Button text="Salary Disbursement" prefWidth="200.0" onAction="#launchSalary" />
+        <Button text="Generate Report" prefWidth="200.0" onAction="#launchReports" />
+    </children>
+</VBox>

@@ -1,0 +1,28 @@
+DairyFarmer : 
+Id = 6546321
+Name = fgjdhja
+Password = 1234
+PhoneNo = 01234567891
+Email = fgjdhja@gmail.com
+Address = zcaac
+Gender = Male
+Dob = 2000-04-23
+Doj = 2026-04-10
+FarmerStatus = Active
+BackAccountNumber = 6202669123456
+AssignedRateCategory = Standard
+
+DairyFarmer : 
+Id = 1650123
+Name = svcgsd
+Password = 1234
+PhoneNo = 01234567892
+Email = svcgsd@gmail.com
+Address = sca c
+Gender = Female
+Dob = 2000-04-09
+Doj = 2026-04-10
+FarmerStatus = Inactive
+BackAccountNumber = 7014476123456
+AssignedRateCategory = Premium
+

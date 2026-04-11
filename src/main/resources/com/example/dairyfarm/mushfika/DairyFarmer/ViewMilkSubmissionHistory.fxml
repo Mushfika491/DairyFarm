@@ -9,34 +9,37 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="537.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.ViewMilkSubmissionHistoryController">
+<AnchorPane prefHeight="556.0" prefWidth="658.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.ViewMilkSubmissionHistoryController">
    <children>
-      <Label layoutX="181.0" layoutY="38.0" style="-fx-background-color: grey;" text="View Milk Submission History" textFill="WHITE">
+      <Label layoutX="161.0" layoutY="33.0" style="-fx-background-color: grey;" text="View Milk Submission History" textFill="WHITE">
          <font>
-            <Font name="System Bold" size="18.0" />
+            <Font name="System Bold" size="24.0" />
          </font>
       </Label>
-      <TableView fx:id="submissionRecordTableView" layoutX="63.0" layoutY="87.0" prefHeight="192.0" prefWidth="479.0">
+      <TableView fx:id="submissionRecordTableView" layoutX="35.0" layoutY="98.0" prefHeight="234.0" prefWidth="588.0">
         <columns>
           <TableColumn fx:id="submissionIdTableColumn" prefWidth="95.0" text="Submission ID" />
-          <TableColumn fx:id="milkTypeTableColumn" prefWidth="78.0" text="Milk Type" />
-            <TableColumn fx:id="milkQuantityTableColumn" prefWidth="96.0" text="Milk Quantity" />
-            <TableColumn fx:id="supplyDateTableColumn" prefWidth="96.0" text="Supply Date" />
-            <TableColumn fx:id="submissionStatusTableColumn" prefWidth="113.0" text="Submission Status" />
+          <TableColumn fx:id="milkIdTableColumn" prefWidth="84.0" text="Milk ID" />
+            <TableColumn fx:id="milkTypeTableColumn" prefWidth="87.0" text="Milk Type" />
+            <TableColumn fx:id="quantityTableColumn" prefWidth="86.0" text="Qantity" />
+            <TableColumn fx:id="unitTableColumn" prefWidth="64.0" text="Unit" />
+            <TableColumn fx:id="supplyDateTableColumn" prefWidth="99.0" text="Supply Date" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="72.0" text="Status" />
         </columns>
       </TableView>
-      <Label layoutX="63.0" layoutY="345.0" text="Start Date :" />
-      <DatePicker fx:id="filterStartDateDatePicker" layoutX="136.0" layoutY="341.0" prefHeight="25.0" prefWidth="148.0" />
-      <Label layoutX="63.0" layoutY="388.0" text="End Date :" />
-      <DatePicker fx:id="filterEndDateDatePicker" layoutX="136.0" layoutY="384.0" prefHeight="25.0" prefWidth="148.0" />
-      <Label layoutX="358.0" layoutY="338.0" text="Submission Status :" />
-      <ComboBox fx:id="filterSubmissionStatusComboBox" layoutX="358.0" layoutY="369.0" prefWidth="150.0" />
-      <Button layoutX="168.0" layoutY="459.0" mnemonicParsing="false" onAction="#loadTableButtonOnAction" prefHeight="25.0" prefWidth="252.0" text="Load Table" />
-      <Label layoutX="63.0" layoutY="308.0" prefHeight="17.0" prefWidth="76.0" text="Filter By :" textFill="#257de1">
+      <Label layoutX="63.0" layoutY="406.0" text="Start Date :" />
+      <DatePicker fx:id="filterStartDateDatePicker" layoutX="136.0" layoutY="402.0" prefHeight="25.0" prefWidth="227.0" />
+      <Label layoutX="63.0" layoutY="449.0" text="End Date :" />
+      <DatePicker fx:id="filterEndDateDatePicker" layoutX="136.0" layoutY="445.0" prefHeight="25.0" prefWidth="227.0" />
+      <Label layoutX="416.0" layoutY="408.0" text="Submission Status :" />
+      <ComboBox fx:id="filterSubmissionStatusComboBox" layoutX="416.0" layoutY="437.0" prefHeight="25.0" prefWidth="205.0" />
+      <Button layoutX="174.0" layoutY="495.0" mnemonicParsing="false" onAction="#loadTableButtonOnAction" prefHeight="25.0" prefWidth="336.0" text="Load Table" />
+      <Label layoutX="63.0" layoutY="369.0" prefHeight="17.0" prefWidth="76.0" text="Filter By :" textFill="#257de1">
          <font>
             <Font name="System Bold" size="13.0" />
          </font>
       </Label>
+      <Label fx:id="successMessageLabel" layoutX="35.0" layoutY="341.0" prefHeight="17.0" prefWidth="308.0" textFill="#0a750c" />
+      <Label fx:id="errorMessageLabel" layoutX="351.0" layoutY="341.0" prefHeight="17.0" prefWidth="299.0" textFill="#940d0d" />
    </children>
 </AnchorPane>

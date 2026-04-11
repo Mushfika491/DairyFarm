@@ -139,21 +139,38 @@ public class CreateAccountController
         }
 
         if (flag){
-            File file;
+
             if (type == "Dairy Farmer") {
                 DairyFarmer dairyFarmer = new DairyFarmer(name, phonNo, email, address, gender, password, dob);
                 farmerList.add(dairyFarmer);
 
+                File file1 = new File("farmer.bin");
+                File file2 = new File("farmer.txt");
+                FileOutputStream fos;
+                ObjectOutputStream oos;
+
                 try {
-                    file = new File("Create Account.bin");
-                    FileOutputStream fos = new FileOutputStream(file, true);
-                    ObjectOutputStream oos = new ObjectOutputStream(fos);
+                    if (file1.exists()){
+                        fos = new FileOutputStream(file1, true);
+                        oos = new ObjectOutputStream(fos);
+                    }
+                    else {
+                        fos = new FileOutputStream(file1);
+                        oos = new ObjectOutputStream(fos);
+                    }
                     oos.writeObject(dairyFarmer);
                     oos.close();
+
+                    //for text file
+                    FileWriter fw = new FileWriter(file2,true);
+                    fw.write(dairyFarmer.toString() + "\n\n");
+                    fw.close();
 
                 } catch (Exception e) {
                     e.printStackTrace();
                 }
+
+
                 successMessageLabel.setText("Account Created Successfully");
                 outputTextArea.setText(dairyFarmer.toString());
 
@@ -165,6 +182,9 @@ public class CreateAccountController
                 dobDatePicker.setValue(null);
                 passPasswordField.clear();
                 userTypeComboBox.setValue(null);
+
+            } else if (type.equals("Operation Manager")) {
+
 
             }
         }

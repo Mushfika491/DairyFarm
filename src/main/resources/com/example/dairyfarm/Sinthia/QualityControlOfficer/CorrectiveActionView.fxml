@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10.0" prefHeight="500.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Sinthia.QualityControlOfficer.controller.CorrectiveActionController">
+    <TableView fx:id="actionTable" prefHeight="250.0">
+        <columns>
+            <TableColumn fx:id="idCol" text="Action ID" />
+            <TableColumn fx:id="issueIdCol" text="Issue ID" />
+            <TableColumn fx:id="assignedCol" text="Assigned To" />
+            <TableColumn fx:id="statusCol" text="Status" />
+        </columns>
+    </TableView>
+    <TextField fx:id="idField" promptText="Action ID" />
+    <TextField fx:id="issueIdField" promptText="Related Issue ID" />
+    <TextField fx:id="assignedField" promptText="Assigned Personnel" />
+    <ComboBox fx:id="statusCombo" promptText="Status" />
+    <TextArea fx:id="descArea" promptText="Action Description" prefHeight="60"/>
+    <Button onAction="#handleSave" text="Record Action" />
+</VBox>

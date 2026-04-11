@@ -1,27 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
-<?import javafx.scene.control.ComboBox?>
-<?import javafx.scene.control.DatePicker?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
 <AnchorPane prefHeight="431.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dairyfarm.Mushfika.DairyFarmer.ModifySubmittedDataController">
    <children>
-      <Label layoutX="209.0" layoutY="48.0" style="-fx-background-color: grey;" text="Modify Milk Submission" textFill="#f5f2f2">
+      <Label layoutX="137.0" layoutY="44.0" style="-fx-background-color: grey;" text="Modify Milk Submission Info" textFill="#f5f2f2">
          <font>
-            <Font name="System Bold" size="18.0" />
+            <Font name="System Bold" size="24.0" />
          </font>
       </Label>
-      <Label fx:id="submittedSupplyDataRecordLabel" layoutX="67.0" layoutY="101.0" prefHeight="137.0" prefWidth="472.0" style="-fx-background-color: #c6f5ea;" text="Label" />
-      <Label layoutX="38.0" layoutY="261.0" text="Milk Quantity :" />
-      <Label layoutX="38.0" layoutY="315.0" text="Milk Type :" />
-      <Label layoutX="322.0" layoutY="261.0" text="Supply Date :" />
-      <TextField fx:id="milkQualityTextField" layoutX="134.0" layoutY="257.0" />
-      <ComboBox fx:id="milkTypeComboBox" layoutX="134.0" layoutY="311.0" prefWidth="150.0" />
-      <DatePicker fx:id="supplyDateDatePicker" layoutX="403.0" layoutY="257.0" prefHeight="25.0" prefWidth="157.0" />
-      <Button layoutX="202.0" layoutY="365.0" mnemonicParsing="false" onAction="#updateButtonOnAction" text="Update Suppled Milk Submission Data" />
+      <TableView fx:id="submissionListTableView" layoutX="26.0" layoutY="116.0" prefHeight="200.0" prefWidth="532.0">
+        <columns>
+          <TableColumn fx:id="submissionIdTableColumn" prefWidth="92.0" text="Submision ID" />
+          <TableColumn fx:id="milkIdTableColumn" prefWidth="85.0" text="Milk ID" />
+            <TableColumn fx:id="typeTableColumn" prefWidth="71.0" text="Milk Type" />
+            <TableColumn fx:id="quantityTableColumn" prefWidth="71.0" text="Quantity" />
+            <TableColumn fx:id="unitTableColumn" prefWidth="55.0" text="Unit" />
+            <TableColumn fx:id="supplyDateTableColumn" prefWidth="88.0" text="Supply Date" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="69.0" text="Status" />
+        </columns>
+      </TableView>
+      <Button fx:id="loadTableButton" layoutX="34.0" layoutY="335.0" mnemonicParsing="false" onAction="#loadTableButtonOnAction" prefHeight="25.0" prefWidth="200.0" text="Load Table" />
+      <Button layoutX="369.0" layoutY="335.0" mnemonicParsing="false" onAction="#modifyButtonOnAction" text="Modify Selected Submission Info" />
+      <Label fx:id="messageLabel" layoutX="29.0" layoutY="382.0" prefHeight="17.0" prefWidth="526.0" textFill="#bf3111" />
    </children>
 </AnchorPane>
