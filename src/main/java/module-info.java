@@ -1,4 +1,7 @@
- module com.example.dairyfarm {
+
+
+module com.example.dairyfarm {
+
     requires javafx.controls;
     requires javafx.fxml;
 
@@ -10,6 +13,7 @@
 
 //    opens com.example.dairyfarm to javafx.fxml;
     exports com.example.dairyfarm;
+
 
     exports com.example.dairyfarm.Mushfika.DairyFarmer;
 
@@ -27,6 +31,8 @@
     opens com.example.dairyfarm.Sinthia to javafx.base, javafx.fxml;
 
     
+
+
 
 
 
